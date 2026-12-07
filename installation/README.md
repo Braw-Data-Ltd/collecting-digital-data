@@ -7,7 +7,7 @@ For this course we recommend using [Google Colab](https://colab.research.google.
 **Getting started with Colab:**
 1. Go to [colab.research.google.com](https://colab.research.google.com/)
 2. Sign in with your Google account
-3. Open a notebook using the "Open in Colab" badges in the course README
+3. Open a notebook using the "Open in Colab" badges in the [code README](../code/README.md)
 4. For R notebooks: go to **Runtime > Change runtime type** and select **R**
 5. You're ready to go — all Python packages are pre-installed
 

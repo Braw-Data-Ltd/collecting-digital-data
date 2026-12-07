@@ -32,19 +32,7 @@ This repository houses the materials for this half-day session, adapted from a o
 
 The practicals contain Python and R code for you to execute.
 
-You can complete the lessons online without the need to install or download anything. Simply click on the relevant link for each lesson below.
-
-You need a Google account to be able to run the code notebooks. Once you have a [Google account](https://support.google.com/accounts/answer/27441?hl=en) then please click the *Open in Colab* link.
-
-#### Python
-
-* Practical 1: Web Scraping [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Braw-Data-Ltd/collecting-digital-data/blob/main/code/practical-1-web-scraping-2026-12-07-Python.ipynb)
-* Practical 2: UK Police API [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Braw-Data-Ltd/collecting-digital-data/blob/main/code/practical-2-uk-police-api-2026-12-07-Python.ipynb)
-
-#### R
-
-* Practical 1: Web Scraping [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Braw-Data-Ltd/collecting-digital-data/blob/main/code/practical-1-web-scraping-2026-12-07-R.ipynb)
-* Practical 2: UK Police API [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Braw-Data-Ltd/collecting-digital-data/blob/main/code/practical-2-uk-police-api-2026-12-07-R.ipynb)
+Open the practical notebooks in Google Colab from the [code README](code/README.md).
 
 ### Presentations
 
@@ -59,7 +47,7 @@ You need a Google account to be able to run the code notebooks. Once you have a 
 ## Instructor
 
 **Dr Diarmuid McDonnell**
-Director, [Braw Data Ltd](https://www.brawdata.co.uk)
+Director, [Braw Data Ltd](https://www.brawdata.com)
 Visiting Fellow, [Gradel Institute of Charity](https://www.gradelinstituteofcharity.co.uk/diarmuid-mcdonnell), University of Oxford
 
 ## Acknowledgements
